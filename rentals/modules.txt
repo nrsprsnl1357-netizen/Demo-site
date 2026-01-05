@@ -1,0 +1,1 @@
+Manage Rentals in Frappe
