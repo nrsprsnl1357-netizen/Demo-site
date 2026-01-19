@@ -1,0 +1,13 @@
+cat <<EOF > driver.csv
+first_name,last_name,phone_number,license_number
+John,Doe,9876543210,LIC1001
+Jane,Smith,9123456780,LIC1002
+Michael,Brown,9988776655,LIC1003
+Emily,Johnson,9012345678,LIC1004
+David,Wilson,8899776655,LIC1005
+Sarah,Taylor,9345678901,LIC1006
+Daniel,Anderson,9765432109,LIC1007
+Laura,Thomas,9556677889,LIC1008
+Chris,Martin,9871234560,LIC1009
+Anna,Moore,9098765432,LIC1010
+EOF

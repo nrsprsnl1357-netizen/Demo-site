@@ -1,0 +1,44 @@
+{% extends "templates/web.html" %}
+
+{% block page_content %}
+
+<h1>{{ title }}</h1>
+<h2>Color: {{ doc.color }}</h2>
+
+<!-- IMAGE SECTION -->
+{% if doc.vehicle_image %}
+    <!-- If image exists -->
+    <img src="{{ doc.vehicle_image }}"
+         class="img-fluid mb-3"
+         style="max-width: 500px;">
+{% else %}
+    <!-- If NO image -->
+    <div style="position: relative; display: inline-block;">
+        <img src="/private/files/bmw-m3-angel-eyes-black-background-5k-5000x3000-896.jpg"
+             class="img-fluid"
+             style="max-width: 500px; filter: blur(6px);">
+
+        <div style="
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background: rgba(0,0,0,0.6);
+            color: white;
+            padding: 10px 15px;
+            border-radius: 6px;
+            font-size: 14px;
+        ">
+            Image Not Available
+        </div>
+    </div>
+{% endif %}
+
+<br><br>
+
+<!-- BOOK RIDE BUTTON -->
+<a href="/order-a-ride/new?vehicle={{doc.name}}" class="btn btn-info">
+    Book Ride
+</a>
+
+{% endblock %}

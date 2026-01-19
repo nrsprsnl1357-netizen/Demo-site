@@ -1,0 +1,29 @@
+{
+ "attach_files": "",
+ "attach_print": 0,
+ "channel": "Email",
+ "creation": "2026-01-12 12:51:15.837001",
+ "days_in_advance": 0,
+ "docstatus": 0,
+ "doctype": "Notification",
+ "document_type": "Ride Bokking",
+ "enabled": 1,
+ "event": "New",
+ "idx": 0,
+ "is_standard": 1,
+ "message": "hey, new booking has arrived!\n\n<a href=\"http://demo-site:8001/app\">click here to view</a>",
+ "message_type": "HTML",
+ "modified": "2026-01-12 12:51:15.837001",
+ "modified_by": "Administrator",
+ "module": "Manage Rentals in Frappe",
+ "name": "New Booking Arrived",
+ "owner": "Administrator",
+ "recipients": [
+  {
+   "receiver_by_role": "System Manager"
+  }
+ ],
+ "send_system_notification": 0,
+ "send_to_all_assignees": 0,
+ "subject": "{{doc.customer_name}} booked a vehicle!"
+}
