@@ -102,7 +102,7 @@
  "index_web_pages_for_search": 1,
  "is_published_field": "is_published",
  "links": [],
- "modified": "2026-01-12 13:09:45.521657",
+ "modified": "2026-01-19 13:33:28.313724",
  "modified_by": "Administrator",
  "module": "Manage Rentals in Frappe",
  "name": "Vehicle",
@@ -119,6 +119,14 @@
    "report": 1,
    "role": "System Manager",
    "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "export": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Vehicle Manager",
    "write": 1
   }
  ],

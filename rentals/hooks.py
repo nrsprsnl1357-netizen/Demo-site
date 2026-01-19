@@ -146,24 +146,16 @@ doc_events = {
 # Scheduled Tasks
 # ---------------
 
-# scheduler_events = {
-# 	"all": [
-# 		"rentals.tasks.all"
-# 	],
-# 	"daily": [
-# 		"rentals.tasks.daily"
-# 	],
-# 	"hourly": [
-# 		"rentals.tasks.hourly"
-# 	],
-# 	"weekly": [
-# 		"rentals.tasks.weekly"
-# 	],
-# 	"monthly": [
-# 		"rentals.tasks.monthly"
-# 	],
-# }
-
+scheduler_events = {
+	"weekly": [
+		"rentals.api.send_payment_reminders"
+	],
+    "Cron": {
+        "25 11 * * 1": [
+            "rentals.api.send_payment_reminders"
+        ]
+}
+}
 # Testing
 # -------
 
